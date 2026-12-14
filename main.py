@@ -2,11 +2,22 @@
 """Write the one-line Bitcoin price call for Friday, Dec 18, 2026.
 
 Gate (competition.yaml): /output/entry.txt must be UTF-8 text of
-1 to 160 characters, not only white space. The entry names one exact
-BTC/USD figure for next Friday and the single reason behind it:
-funding is negative on both Binance (-0.0018%) and OKX (-0.0031%),
-so shorts pay longs and cover into the Friday quad-witching expiry,
-with the covering bid stopping under the round-number wall.
+1 to 160 characters, not only white space.
+
+The call, grounded in the market as of Monday, Dec 14, 2026: BTC
+traded near 47,600 USD after a roughly 62% fall from its record,
+with the Fear and Greed Index at 7 yet about 70% of accounts long.
+US spot ETFs took in 571m USD in the week of Dec 7-11, ending six
+weeks of outflows, but sold 197m USD on the Friday and December
+stayed 804m USD net negative, so the bid looked fragile. Against
+that, the Bank of England, the ECB and the Bank of Japan were all
+expected to hike 25bp on Thursday Dec 17 or Friday Dec 18, a week
+after the Fed raised to 4.00-4.25% and pencilled in two more hikes
+for 2027. Three hikes in two days tighten global liquidity right
+into Friday's quad-witching close, and a market that is 70% long
+has more to cut than to add. The call sits 2.5% under spot, at the
+46,300-46,500 support shelf, rather than chasing a squeeze on
+near-zero funding.
 """
 
 import os
@@ -14,9 +25,9 @@ import re
 import sys
 
 ENTRY = (
-    "BTC $49,640 on Friday, Dec 18: funding -0.0018% on Binance, "
-    "-0.0031% on OKX pays longs, so shorts cover into quad-witching "
-    "expiry under the round-number wall."
+    "BTC $46,420 on Friday, Dec 18: the BoE, ECB and BoJ are all "
+    "expected to hike 25bp on Thursday or Friday, tightening "
+    "liquidity on a market 70% long."
 )
 
 MAX_CHARS = 160
