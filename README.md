@@ -6,11 +6,11 @@
 
 Entry for the make.fun bounty [Bitcoin Next Friday: One Number, One Reason](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c).
 
-`main.py` (Python 3 standard library only) writes one 147-character line to `/output/entry.txt`, falling back to `./entry.txt` when `/output` is not writable. The gate allows 1 to 160 UTF-8 characters, not only white space; the program validates those caps, plus the single-dollar-figure rule, before writing.
+`main.py` (Python 3 standard library only) writes one 141-character line to `/output/entry.txt`, falling back to `./entry.txt` when `/output` is not writable. The gate allows 1 to 160 UTF-8 characters, not only white space; the program validates those caps, plus the single-dollar-figure rule, before writing.
 
 ## Entry
 
-> BTC $46,420 on Friday, Dec 18: the BoE, ECB and BoJ are all expected to hike 25bp on Thursday or Friday, tightening liquidity on a market 70% long.
+> BTC $46,420 on Friday, Dec 18: the BoE and ECB are expected to hike 25bp Thursday, the BoJ Friday, tightening liquidity on a market 70% long.
 
 ## Why this number
 
@@ -31,4 +31,4 @@ Bitcoin traded near $47,600 on Monday, Dec 14, 2026, about 62% below its $126,08
 python3 main.py
 ```
 
-Output is deterministic: the same 147 bytes on every run.
+Output is deterministic: the same 141 bytes on every run.

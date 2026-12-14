@@ -25,9 +25,9 @@ import re
 import sys
 
 ENTRY = (
-    "BTC $46,420 on Friday, Dec 18: the BoE, ECB and BoJ are all "
-    "expected to hike 25bp on Thursday or Friday, tightening "
-    "liquidity on a market 70% long."
+    "BTC $46,420 on Friday, Dec 18: the BoE and ECB are expected "
+    "to hike 25bp Thursday, the BoJ Friday, tightening liquidity "
+    "on a market 70% long."
 )
 
 MAX_CHARS = 160
