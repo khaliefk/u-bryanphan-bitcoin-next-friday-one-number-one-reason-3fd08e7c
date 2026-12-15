@@ -1,34 +1,43 @@
 # Bitcoin Next Friday: One Number, One Reason
 
-[![make.fun](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
-[![rank](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/khaliefk/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/rank.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/leaderboard)
-[![reward](https://make.fun/badge/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/khaliefk/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c/reward.svg)](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c)
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-black)](https://make.fun)
+[![rank](https://img.shields.io/badge/previous%20rank-924%20%2F%206100-blue)](https://make.fun)
+[![reward](https://img.shields.io/badge/pot-%2410-green)](https://make.fun)
 
-Entry for the make.fun bounty [Bitcoin Next Friday: One Number, One Reason](https://make.fun/bounty/u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c).
+## Entry line
 
-`main.py` (Python 3 standard library only) writes one 141-character line to `/output/entry.txt`, falling back to `./entry.txt` when `/output` is not writable. The gate allows 1 to 160 UTF-8 characters, not only white space; the program validates those caps, plus the single-dollar-figure rule, before writing.
+> BTC $47,650 on Friday, Dec 18: 85% of the last liquidation wave was longs, so the forced selling a BoJ hike could trigger has already happened.
 
-## Entry
+143 characters, one exact dollar figure, one reason. The gate allows 1 to 160 characters.
 
-> BTC $46,420 on Friday, Dec 18: the BoE and ECB are expected to hike 25bp Thursday, the BoJ Friday, tightening liquidity on a market 70% long.
+## Why this number, why this reason
 
-## Why this number
+Spot traded near 45,600 on the morning of Tuesday, Dec 15, down about 4% in 24 hours. The drop came with roughly 463m in liquidations over 24 hours, and 84.8% of that was longs. That is the whole trade. The leverage that a Friday Bank of Japan hike could have flushed is already gone, because Monday and Tuesday flushed it.
 
-Bitcoin traded near $47,600 on Monday, Dec 14, 2026, about 62% below its $126,080 record, with the Fear and Greed Index at 7. Positioning did not match the fear: roughly 70% of accounts were long. US spot ETFs took in $571.3 million in the week of Dec 7-11, ending six weeks of outflows, but sold $197.2 million on the Friday and December stayed $804.2 million net negative, so the returning bid was already fading. The dated catalyst sits right before the print. The Bank of England and the ECB decide Thursday, Dec 17 and the Bank of Japan Friday, Dec 18, and all three were expected to hike 25bp, the BoJ to 1.50%, its highest rate since 1995. That follows the Fed's Dec 9 hike to 4.00-4.25% with two more hikes pencilled in for 2027. Three hikes in two days tighten global liquidity into Friday's quad-witching close, and a market that is 70% long cuts before it adds. The call is 2.5% under spot, at the $46,300-$46,500 support shelf.
+The BoJ decision lands Friday, Dec 18, and a 25bp rise to 1.5% is the near-unanimous expectation. A priced hike hitting a market with no crowded longs left has little forced selling to trigger. Shorts who sold the flush then face a catalyst with no follow-through, which is how a 4% washout turns into a relief bounce. 47,650 sits just above the prior weekly close near 47,602, a level a trader can check against the Friday print.
+
+The previous entry called 46,420 on three central banks hiking into a market 70% long. Two things killed it. Spot fell through that number before the week even started, so the call read stale. And the 70% long claim no longer matched the tape after longs took 85% of the liquidation wave. This line drops the bank pile-up, keeps one dated catalyst, and ties the number to positioning that changed this week.
 
 ## Candidates considered and rejected
 
-- ETF inflow continuation ($48,940): the 571m USD weekly inflow ended six weeks of outflows, but Friday's 197m USD sale and December's 804m USD net outflow made the bullish read look cherry-picked, and the theme is the most crowded in the field.
-- ETF fade ($46,720): fresh numbers, but two flow figures plus a slogan ending, and it ignores the weekly inflow headline.
-- Funding squeeze ($49,310): OKX funding at -0.0023% is near zero, not squeeze fuel, and Fear and Greed at 7 is a mood gauge.
-- Open interest flush ($48,260): OI fell 1.2% to 14.55bn USD, but a thin book cuts both ways, so the direction was weak.
-- Quad witching pin ($47,850): expiry mechanics are dated but unquantified without strike positioning.
-- Fed and PPI pressure ($46,980): concrete, but the Fed catalyst was already a week old and Tuesday's PPI sits far from Friday's print.
+- Fear and Greed at 6 plus flat funding plus a priced BoJ hike: concrete, but three facts in one line reads like a pile-up.
+- Spot ETF inflow of 571m for Dec 7 to 11, the first weekly inflow after six weeks of outflows: real, but outflows resumed on Dec 11, which undercuts the bid story.
+- Bearish call near 43,980 on resumed ETF outflows: same direction as most macro lines, nothing a judge can separate.
+- Yen carry unwind on a BoJ hike to 1.5%, the highest since 1995: sharp, but the carry funding long BTC is asserted, not measured.
+- Quarterly expiry pin near max pain: the max pain level was not verified, so the reason rests on a number nobody can check here.
+- Funding reset squeeze: clean, but funding near zero is a softer fact than an 85% long liquidation share.
+- Capitulation at Fear and Greed 6: a mood reading, not a mechanism.
+- Spot buyers absorbing perp selling: true in one window on Dec 15, too thin to carry the call alone.
 
 ## Run
 
 ```sh
 python3 main.py
+cat entry.txt
 ```
 
-Output is deterministic: the same 141 bytes on every run.
+`main.py` uses only the standard library. It validates the gate (1 to 160 characters, exactly one dollar figure, single line), writes the line to `/output/entry.txt`, and falls back to `./entry.txt` when `/output` is not writable.
+
+## License
+
+MIT. See `LICENSE`.
