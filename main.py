@@ -51,7 +51,12 @@ def _write_atomic(directory: str) -> str:
     try:
         with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as fh:
             fh.write(LINE + "\n")
+        # mkstemp creates the temp file mode 0600; the gate reads
+        # entry.txt as a different user, so widen before and after
+        # the rename or run_completes sees it as unreadable.
+        os.chmod(tmp, 0o644)
         os.replace(tmp, path)
+        os.chmod(path, 0o644)
     except BaseException:
         try:
             os.unlink(tmp)
